@@ -1,3 +1,5 @@
+Follow these instructions to run a TPC-H Scale Factor 1000 Benchmark comparing S64 DA and PostgreSQL
+
 Load the benchmark data
 -----------------------
 
